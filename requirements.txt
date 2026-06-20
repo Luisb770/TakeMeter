@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+python-dotenv
+pandas
+groq
+transformers
+datasets
+scikit-learn
+torch
+matplotlib
+seaborn
+numpy
