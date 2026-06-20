@@ -42,11 +42,6 @@ python 7_classify.py            # interactive classifier (stretch feature)
 - **Size:** *(fill in)*
 - **Split:** 70/15/15 train/val/test, stratified, random_state=42
 
-| Label | Count | % |
-|---|---|---|
-| dd | *(fill in)* | |
-| hot_take | *(fill in)* | |
-| loss_porn | *(fill in)* | |
 
 ---
 
@@ -57,50 +52,3 @@ python 7_classify.py            # interactive classifier (stretch feature)
 
 ---
 
-## Evaluation Results
-
-*(Fill in after running steps 4–6)*
-
-### Overall Accuracy
-
-| Model | Accuracy |
-|---|---|
-| Zero-shot baseline (Groq llama-3.3-70b) | |
-| Fine-tuned DistilBERT | |
-
-### Per-Class F1 — Fine-tuned Model
-
-| Label | Precision | Recall | F1 |
-|---|---|---|---|
-| dd | | | |
-| hot_take | | | |
-| loss_porn | | | |
-
-### Confusion Matrix
-
-*(Copy from outputs/evaluation_report.md)*
-
----
-
-## Wrong Predictions Analysis
-
-*(Fill in 3 examples from outputs/finetuned_wrong_predictions.json)*
-
----
-
-## Reflection
-
-*(Fill in: what did the model actually learn vs. what you intended?)*
-
----
-
-## AI Usage
-
-1. *(Fill in: describe 2 specific uses, what the AI produced, what you changed)*
-2.
-
----
-
-## Spec Reflection
-
-*(Fill in: one way the spec guided you, one way you diverged)*
