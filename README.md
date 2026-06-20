@@ -39,7 +39,6 @@ python 7_classify.py            # interactive classifier (stretch feature)
 ## Dataset
 
 - **Source:** r/WallStreetBets (old.reddit.com, no API key required)
-- **Size:** *(fill in)*
 - **Split:** 70/15/15 train/val/test, stratified, random_state=42
 
 
